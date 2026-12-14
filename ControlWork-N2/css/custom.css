@@ -1,0 +1,252 @@
+/* Фирменный слой поверх Bootstrap 5.3.8. Сетка и компоненты остаются Bootstrap. */
+:root,
+[data-bs-theme="dark"] {
+  --park-bg: #0d211b;
+  --park-surface: #152d24;
+  --park-line: #344a3d;
+  --park-gold: #e5b660;
+  --bs-body-bg: var(--park-bg);
+  --bs-body-color: #f1f1e7;
+  --bs-secondary-color: #b0bfb2;
+  --bs-secondary-rgb: 176, 191, 178;
+  --bs-tertiary-bg: #1b342a;
+  --bs-border-color: var(--park-line);
+  --bs-link-color: #e5c17e;
+  --bs-link-hover-color: #ffe1a5;
+  --bs-body-font-family: "Segoe UI", Arial, sans-serif;
+  --bs-border-radius: .4rem;
+  --bs-border-radius-lg: .6rem;
+}
+body { min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+img { max-width: 100%; height: auto; }
+[hidden] { display: none !important; }
+[id] { scroll-margin-top: 1.5rem; }
+:focus-visible { outline: 3px solid var(--park-gold); outline-offset: 4px; }
+::selection { color: #13291f; background: #e5b660; }
+.skip-link { position: absolute; top: .5rem; left: .5rem; padding: .75rem; background: #e5b660; color: #10281f; z-index: 1100; }
+.site-header { background: #10271f; border-bottom: 1px solid var(--park-line); }
+.site-header .navbar { min-height: 104px; }
+.park-brand { display: flex; align-items: center; gap: .85rem; margin-right: 1rem; }
+.park-brand__logo { display: block; width: 108px; height: auto; aspect-ratio: 4 / 3; object-fit: cover; flex-shrink: 0; }
+.park-brand__caption { color: #c8d0be; font-size: .6rem; line-height: 1.65; letter-spacing: .13em; }
+.row > *, .feature-row > div, .island-route li > div { min-width: 0; }
+.info-panel a, .site-footer a { overflow-wrap: anywhere; }
+.navbar-nav { --bs-nav-link-color: #c1c9bd; --bs-nav-link-hover-color: #fff; }
+.navbar-nav .nav-link.active { color: var(--park-gold); }
+.btn { font-weight: 600; padding: .72rem 1.15rem; }
+.btn-lg { padding: .95rem 1.4rem; font-size: 1rem; }
+.btn-sm { padding: .55rem .8rem; font-size: .82rem; }
+.btn-primary {
+  --bs-btn-color: #14261c; --bs-btn-bg: #e5b660; --bs-btn-border-color: #e5b660;
+  --bs-btn-hover-color: #102018; --bs-btn-hover-bg: #f3c878; --bs-btn-hover-border-color: #f3c878;
+  --bs-btn-active-color: #102018; --bs-btn-active-bg: #d6a34b; --bs-btn-active-border-color: #d6a34b;
+  --bs-btn-disabled-color: #14261c; --bs-btn-disabled-bg: #bba06f; --bs-btn-disabled-border-color: #bba06f;
+  --bs-btn-focus-shadow-rgb: 229, 182, 96;
+}
+.btn-outline-light { --bs-btn-border-color: #617265; --bs-btn-color: #eeefe5; --bs-btn-hover-bg: #eeefe5; --bs-btn-hover-border-color: #eeefe5; --bs-btn-hover-color: #12271d; }
+.eyebrow { color: var(--park-gold); letter-spacing: .15em; text-transform: uppercase; font-size: .72rem; font-weight: 650; line-height: 1.65; }
+.section-space { padding: 5rem 0; }
+.section-title { font-size: clamp(2rem, 3.8vw, 3.15rem); letter-spacing: -.045em; font-weight: 650; line-height: 1.12; }
+.section-title em { font-family: Georgia, serif; color: var(--park-gold); font-weight: 400; }
+.section-toned { background: #132920; border-block: 1px solid var(--park-line); }
+.text-link { color: var(--park-gold); font-size: .94rem; text-decoration-thickness: 1px; text-underline-offset: 5px; }
+.price { letter-spacing: -.04em; font-variant-numeric: tabular-nums; }
+.hero { position: relative; isolation: isolate; background: #173326 url('../images/hero.png') center 51% / cover no-repeat; }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(5,20,14,.94), rgba(5,20,14,.64) 38%, rgba(5,20,14,.04) 74%), linear-gradient(0deg, rgba(9,27,18,.65), transparent 35%); }
+.hero__inner { padding-top: 5.3rem; padding-bottom: 2.25rem; }
+.hero__eyebrow { color: #eed3a0; margin-bottom: 1.6rem; }
+.status-dot { width: 6px; height: 6px; display: inline-block; border-radius: 50%; background: var(--park-gold); margin-right: .6rem; vertical-align: middle; }
+.hero__title { font-size: clamp(3rem, 5.6vw, 5.1rem); font-weight: 700; line-height: 1.04; letter-spacing: -.055em; }
+.hero__title em { font-family: Georgia, serif; font-weight: 400; color: #e7c88d; }
+.hero__lead { color: #d1d8cc; line-height: 1.7; max-width: 25rem; margin-top: 1.7rem; font-size: 1.02rem; }
+.hero__caption { display: flex; align-items: center; gap: 1rem; font-size: .65rem; letter-spacing: .18em; color: #c9d0c0; margin-top: 4.5rem; }
+.hero__line { width: 2.5rem; height: 1px; background: var(--park-gold); }
+.park-strip { background: #193025; border-bottom: 1px solid var(--park-line); font-size: .88rem; color: #d9ddcd; }
+.strip-number { color: var(--park-gold); font-family: Georgia, serif; font-size: 1.05rem; margin-right: 1rem; }
+.park-card { --bs-card-bg: #152d24; --bs-card-border-color: #344a3d; transition: transform .2s ease, border-color .2s ease; overflow: hidden; }
+.park-card:hover { transform: translateY(-4px); border-color: #8f9b76; }
+.park-card__picture { position: relative; display: block; overflow: hidden; }
+.park-card__picture img { aspect-ratio: 10/7; width: 100%; height: auto; object-fit: cover; transition: transform .4s ease; }
+.park-card:hover .park-card__picture img { transform: scale(1.025); }
+.park-badge { background: #e5c482; color: #17271b; font-size: .68rem; font-weight: 600; padding: .5rem .65rem; }
+.park-card__picture .badge { position: absolute; top: 1rem; left: 1rem; max-width: calc(100% - 2rem); white-space: normal; text-align: left; line-height: 1.35; }
+.park-card .card-body { padding: 1.45rem; }
+.park-card .card-title { font-size: 1.25rem; letter-spacing: -.02em; line-height: 1.25; }
+.park-card .card-title a { color: #f1f1e7; text-decoration: none; }
+.park-card .card-title a:hover { color: var(--park-gold); }
+.park-card .card-text { font-size: .9rem; line-height: 1.6; }
+.feature-row { display: flex; gap: 1.8rem; padding: 1.8rem 0; border-bottom: 1px solid var(--park-line); }
+.feature-row:first-child { padding-top: 0; }
+.feature-row:last-child { border-bottom: 0; padding-bottom: 0; }
+.feature-row > span { color: #c7ad73; font-family: Georgia, serif; font-size: 1.5rem; }
+.feature-row p { font-size: .94rem; }
+.accordion { --bs-accordion-bg: transparent; --bs-accordion-border-color: var(--park-line); --bs-accordion-active-bg: #1b3328; --bs-accordion-active-color: #ecd09a; --bs-accordion-btn-focus-box-shadow: 0 0 0 .2rem #e5b66045; }
+.accordion-button { padding: 1.5rem 1.25rem; font-weight: 550; }
+.accordion-body { line-height: 1.7; }
+.site-footer { padding: 3.5rem 0 1.5rem; background: #091a15; border-top: 1px solid var(--park-line); }
+.footer-brand { font-size: 1.2rem; letter-spacing: .14em; font-weight: 750; text-decoration: none; color: #e5c68a; }
+.site-footer .col-6 a { display: block; font-size: .88rem; margin-top: .8rem; text-decoration: none; color: #c4cebf; }
+.footer-bottom { border-top: 1px solid #293c30; margin-top: 2rem; padding-top: 1.3rem; color: #b0bfb2; font-size: .75rem; }
+.footer-bottom a { text-decoration: none; }
+.breadcrumb { --bs-breadcrumb-divider-color: #9eae9c; --bs-breadcrumb-item-active-color: #c0cabe; }
+.breadcrumb a { text-decoration: none; }
+.filter-panel, .info-panel { background: var(--park-surface); padding: 1.6rem; border: 1px solid var(--park-line); border-radius: .6rem; }
+.catalog-count { color: #d2d9ca; font-size: .9rem; }
+.form-control, .form-select { background-color: #0e231b; border-color: #526353; padding-block: .75rem; }
+.form-control::placeholder { color: #94a58f; }
+.form-control:focus, .form-select:focus { background-color: #0e231b; border-color: var(--park-gold); box-shadow: 0 0 0 .2rem #e5b66033; }
+.form-label, .form-check-label { font-size: .9rem; }
+.form-text { color: #acbba8; font-size: .77rem; }
+.form-check-input:checked { background-color: #947132; border-color: #d4af65; }
+.form-check-input:focus { box-shadow: 0 0 0 .2rem #e5b66033; border-color: var(--park-gold); }
+.input-group-text { background: #223c2d; border-color: #526353; color: #e5c68a; }
+.product-visual { position: relative; overflow: hidden; border-radius: .7rem; border: 1px solid var(--park-line); }
+.product-visual img { display: block; width: 100%; }
+.product-visual__caption { display: block; padding: .9rem 1rem; background: #172e23; font-size: .65rem; letter-spacing: .16em; color: #bfc6ad; }
+.product-title { font-size: clamp(2rem, 3.5vw, 3rem); }
+.table { --bs-table-bg: transparent; --bs-table-color: #d0d9c8; --bs-table-border-color: #354b3b; }
+.table > :not(caption) > * > * { padding: 1rem .5rem; }
+.table tbody th { font-weight: 500; width: 40%; }
+.table td { min-width: 150px; }
+.table caption { padding-bottom: 1.3rem; }
+.included-list { padding-left: 1.2rem; }
+.included-list li { padding-left: .4rem; margin-bottom: .85rem; }
+.included-list li::marker { color: var(--park-gold); }
+.modal { --bs-modal-bg: #173024; --bs-modal-border-color: #506349; }
+.alert-info { --bs-alert-color: #d1e0cf; --bs-alert-bg: #1e3c30; --bs-alert-border-color: #49634f; }
+.alert-secondary { --bs-alert-color: #cad1bd; --bs-alert-bg: #1e3025; --bs-alert-border-color: #425341; }
+.island-panel { background-image: radial-gradient(#6c805b50 1px, transparent 1px); background-size: 20px 20px; }
+.island-route { padding: 1rem 0 0; margin: 0; list-style: none; }
+.island-route li { display: flex; gap: 1.4rem; padding: 1rem 0; }
+.island-route span { flex-shrink: 0; display: grid; place-items: center; width: 2.8rem; height: 2.8rem; border: 1px solid #8e9765; border-radius: 50%; color: #e5c88d; background: #173024; }
+.island-route p { color: #b8c4ae; font-size: .92rem; margin-bottom: 0; }
+.welcome { min-height: calc(100svh - 104px); display: flex; align-items: center; background: linear-gradient(0deg, #071b15d9, #071b1580), url('../images/hero.png') center / cover; }
+.welcome__content { padding: 4rem 1rem; }
+.welcome__logo { display: block; width: min(400px, 90%); height: auto; aspect-ratio: 4 / 3; object-fit: cover; margin: 0 auto 2rem; filter: drop-shadow(0 8px 25px #050f0b); }
+.welcome__subtitle { color: #e1e4d8; margin-top: 1.5rem; }
+.welcome__footnote { color: #c4cebc; font-size: .75rem; margin-top: 2rem; letter-spacing: .05em; }
+@media (min-width: 992px) { .filter-panel, .order-summary { position: sticky; top: 1.5rem; } }
+@media (max-width: 1199.98px) { .navbar-collapse { padding: 1rem 0; } .navbar-nav .btn { margin-top: .5rem; } }
+@media (max-width: 991.98px) { .hero { background-position: 61% center; } .hero__inner { padding-top: 4rem; } .hero::before { background: linear-gradient(90deg, #05140ef5, #05140e73 75%), linear-gradient(0deg, #091b12bb, transparent); } }
+@media (max-width: 575.98px) { .section-space { padding: 3.25rem 0; } .hero__inner { padding-top: 3.2rem; } .hero__title { font-size: 3.1rem; } .hero__lead { font-size: .95rem; } .hero__caption { margin-top: 3rem; font-size: .58rem; } .info-panel, .filter-panel { padding: 1.2rem; } .site-footer { padding-top: 2.5rem; } .feature-row { gap: 1rem; } .park-card .card-body { padding: 1.2rem; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; } }
+
+/* Узкие телефоны: логотип, элементы формы и кнопки не растягивают экран. */
+@media (max-width: 575.98px) {
+  .park-brand__logo { width: 94px; }
+  .park-brand__caption { font-size: .55rem; }
+  .hero__title { font-size: clamp(2.55rem, 12.5vw, 3.1rem); }
+  .welcome__content { padding-block: 3rem; }
+  .form-control, .form-select { font-size: 1rem; }
+  .order-summary > .d-flex { flex-wrap: wrap; }
+}
+
+.summary-logo { aspect-ratio: 4 / 3; object-fit: cover; }
+
+/* ПАЛЕОЛАБ — новая визуальная система: музейная графика, кость, графит и терракота. */
+:root, [data-bs-theme="dark"] {
+  --park-bg: #171b20;
+  --park-surface: #222830;
+  --park-line: #414b55;
+  --park-gold: #e58b62;
+  --bs-body-bg: #171b20;
+  --bs-body-color: #f3eee6;
+  --bs-secondary-color: #b6b8b8;
+  --bs-secondary-rgb: 182,184,184;
+  --bs-tertiary-bg: #292f37;
+  --bs-border-color: #414b55;
+  --bs-link-color: #f0a27c;
+  --bs-link-hover-color: #ffc09e;
+  --bs-body-font-family: "Segoe UI", Arial, sans-serif;
+}
+::selection { color: #171b20; background: #e58b62; }
+:focus-visible { outline-color: #f0a27c; }
+.skip-link { background: #e58b62; color: #171b20; }
+.site-header { background: #101419; border-bottom-color: #414b55; }
+.park-brand__logo { display: none; }
+.park-brand__caption { color: #f0a27c; font-size: .88rem; font-weight: 800; letter-spacing: .18em; line-height: 1.15; }
+.park-brand__caption::before { content: "✳"; display: inline-block; margin-right: .55rem; font-size: 1.2rem; color: #e58b62; }
+.navbar-nav { --bs-nav-link-color: #c5c6c5; --bs-nav-link-hover-color: #fff; }
+.navbar-nav .nav-link.active { color: #f0a27c; }
+.btn-primary { --bs-btn-color: #1b1b1b; --bs-btn-bg: #e58b62; --bs-btn-border-color: #e58b62; --bs-btn-hover-color: #171b20; --bs-btn-hover-bg: #f2a17b; --bs-btn-hover-border-color: #f2a17b; --bs-btn-active-color: #171b20; --bs-btn-active-bg: #d9774c; --bs-btn-active-border-color: #d9774c; --bs-btn-focus-shadow-rgb: 229,139,98; --bs-btn-disabled-color: #252525; --bs-btn-disabled-bg: #b8795e; --bs-btn-disabled-border-color: #b8795e; }
+.btn-outline-light { --bs-btn-border-color: #79838d; --bs-btn-color: #f3eee6; --bs-btn-hover-bg: #f3eee6; --bs-btn-hover-border-color: #f3eee6; --bs-btn-hover-color: #171b20; }
+.eyebrow { color: #f0a27c; }
+.section-title em, .hero__title em { color: #f0a27c; }
+.section-toned { background: #20262d; border-color: #414b55; }
+.hero { background-color: #252a30; }
+.hero::before { background: linear-gradient(90deg, rgba(13,17,22,.96), rgba(13,17,22,.72) 42%, rgba(13,17,22,.12) 78%), linear-gradient(0deg, rgba(13,17,22,.72), transparent 40%); }
+.hero__eyebrow { color: #ffd1b9; }
+.hero__title em { color: #ffb18d; }
+.hero__lead { color: #e0ddd7; }
+.status-dot, .hero__line { background: #e58b62; }
+.park-strip { background: #222830; border-color: #414b55; color: #e0ddd7; }
+.strip-number { color: #f0a27c; }
+.park-card { --bs-card-bg: #222830; --bs-card-border-color: #414b55; }
+.park-card:hover { border-color: #e58b62; }
+.park-badge { background: #e58b62; color: #211b18; }
+.park-card .card-title a { color: #f3eee6; }
+.park-card .card-title a:hover, .text-link { color: #f0a27c; }
+.feature-row { border-color: #414b55; }
+.feature-row > span { color: #f0a27c; }
+.accordion { --bs-accordion-border-color: #414b55; --bs-accordion-active-bg: #292f37; --bs-accordion-active-color: #ffb18d; --bs-accordion-btn-focus-box-shadow: 0 0 0 .2rem #e58b6245; }
+.site-footer { background: #101419; border-color: #414b55; }
+.footer-brand { color: #f0a27c; }
+.site-footer .col-6 a { color: #c5c6c5; }
+.footer-bottom { border-color: #414b55; color: #aeb3b7; }
+.filter-panel, .info-panel { background: #222830; border-color: #414b55; }
+.form-control, .form-select { background-color: #171d23; border-color: #59636d; color: #f3eee6; }
+.form-control::placeholder { color: #a4a9ad; }
+.form-control:focus, .form-select:focus { background-color: #171d23; border-color: #e58b62; box-shadow: 0 0 0 .2rem #e58b6233; color: #fff; }
+.form-text { color: #b6b8b8; }
+.form-check-input:checked { background-color: #d9774c; border-color: #e58b62; }
+.form-check-input:focus { border-color: #e58b62; box-shadow: 0 0 0 .2rem #e58b6233; }
+.input-group-text { background: #303943; border-color: #59636d; color: #ffb18d; }
+.product-visual { border-color: #414b55; }
+.product-visual__caption { background: #222830; color: #c6c8c8; }
+.table { --bs-table-color: #e0ddd7; --bs-table-border-color: #414b55; }
+.included-list li::marker { color: #e58b62; }
+.modal { --bs-modal-bg: #222830; --bs-modal-border-color: #59636d; }
+.alert-info { --bs-alert-color: #e2d9d1; --bs-alert-bg: #293943; --bs-alert-border-color: #536b78; }
+.alert-secondary { --bs-alert-color: #d5d3cf; --bs-alert-bg: #2b3036; --bs-alert-border-color: #59636d; }
+.island-panel { background-image: radial-gradient(#e58b6238 1px, transparent 1px); }
+.island-route span { border-color: #e58b62; color: #ffb18d; background: #222830; }
+.island-route p { color: #c4c6c6; }
+.welcome { background: linear-gradient(0deg, #101419e8, #10141988), url('../images/hero.png') center / cover; }
+.welcome__logo { display: none; }
+.welcome__content::before { content: "ПАЛЕОЛАБ"; display: block; width: fit-content; margin: 0 auto 1.5rem; padding: .6rem 1.2rem; border: 1px solid #e58b62; color: #ffb18d; font-size: clamp(2.5rem, 8vw, 5rem); font-weight: 850; letter-spacing: .12em; text-shadow: 0 5px 25px #000; }
+.welcome__subtitle { color: #f3eee6; }
+.welcome__footnote { color: #c7c9c8; }
+@media (max-width: 575.98px) { .park-brand__caption { font-size: .72rem; } }
+
+/* NOIR COFFEE — светлая editorial-эстетика specialty coffee */
+:root, [data-bs-theme="light"], [data-bs-theme="dark"] {
+  --noir-ink:#20251f; --noir-paper:#f4efe6; --noir-cream:#e9dfcf;
+  --noir-olive:#69745a; --noir-orange:#bd7048; --noir-line:#d8cdbd;
+  --park-bg:var(--noir-paper); --park-surface:#fffaf2; --park-line:var(--noir-line); --park-gold:var(--noir-orange);
+  --bs-body-bg:var(--noir-paper); --bs-body-color:var(--noir-ink); --bs-secondary-color:#6e7068;
+  --bs-secondary-rgb:110,112,104; --bs-tertiary-bg:#e9dfcf; --bs-border-color:var(--noir-line);
+  --bs-link-color:#8f4e31; --bs-link-hover-color:#63331f; --bs-body-font-family:Inter,"Segoe UI",Arial,sans-serif;
+}
+html{scroll-behavior:smooth} body{background:var(--noir-paper);color:var(--noir-ink)}
+::selection{background:#bd7048;color:#fffaf2}.site-header{background:#20251f;border:0;box-shadow:0 8px 30px #171a161c}
+.park-brand__caption{color:#f4efe6;letter-spacing:.24em;font-size:1rem}.park-brand__caption::before{content:"◒";color:#d39a72}
+.navbar-nav{--bs-nav-link-color:#d7d0c4;--bs-nav-link-hover-color:#fffaf2}.navbar-nav .nav-link.active{color:#d9a17c}
+.btn-primary{--bs-btn-color:#fffaf2;--bs-btn-bg:#bd7048;--bs-btn-border-color:#bd7048;--bs-btn-hover-bg:#985333;--bs-btn-hover-border-color:#985333;--bs-btn-hover-color:#fff;--bs-btn-active-bg:#81452b;--bs-btn-active-border-color:#81452b}
+.btn-outline-light{--bs-btn-color:#f4efe6;--bs-btn-border-color:#a99d8b;--bs-btn-hover-bg:#f4efe6;--bs-btn-hover-color:#20251f;--bs-btn-hover-border-color:#f4efe6}
+.btn-outline-dark{--bs-btn-color:#20251f;--bs-btn-border-color:#77776c}.eyebrow{color:#9a5938;letter-spacing:.2em;font-size:.68rem;font-weight:800}
+.section-title{font-family:Georgia,"Times New Roman",serif;font-weight:500;letter-spacing:-.045em;color:#20251f}.section-title em,.hero__title em{color:#d9a17c}
+.hero{min-height:690px;background:#282c25 url('../images/hero.svg') center/cover no-repeat;position:relative}
+.hero::before{background:linear-gradient(90deg,rgba(24,28,23,.94),rgba(24,28,23,.78) 44%,rgba(24,28,23,.06) 100%),linear-gradient(0deg,rgba(24,28,23,.5),transparent 55%)}
+.hero__inner{padding-top:8.5rem;padding-bottom:4rem}.hero__title{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-size:clamp(3.7rem,7vw,6.6rem);letter-spacing:-.06em;line-height:.98;color:#fffaf2}.hero__lead{color:#e6ded2;max-width:510px;font-size:1.05rem;line-height:1.8}.hero__eyebrow{color:#e0b08b}.hero__caption{color:#e0d3c3}.status-dot,.hero__line{background:#d39a72}
+.park-strip{background:#e8dfd1;color:#34382f;border-color:#d8cdbd}.strip-number{color:#a65e3b}.section-space{padding-top:6rem;padding-bottom:6rem}.section-toned{background:#e9dfcf;border-color:#d8cdbd}
+.park-card{--bs-card-bg:#fffaf2;--bs-card-border-color:#ddd2c2;border-radius:4px;overflow:hidden;box-shadow:0 12px 35px #4937260c;transition:transform .25s,box-shadow .25s}.park-card:hover{transform:translateY(-6px);border-color:#bd7048;box-shadow:0 20px 45px #49372620}.park-card__picture{height:245px;background:#d5c4ad}.park-card__picture img{height:100%;object-fit:cover;transition:transform .5s}.park-card:hover .park-card__picture img{transform:scale(1.04)}.park-badge{background:#bd7048;color:white;border-radius:2px;letter-spacing:.08em;text-transform:uppercase;font-size:.62rem}.park-card .card-title a{color:#20251f;text-decoration:none}.park-card .card-title a:hover,.text-link{color:#985333}.card-text{line-height:1.65}.price{color:#20251f;font-family:Georgia,serif}
+.feature-row{border-color:#d4c8b7}.feature-row>span{color:#a65e3b}.feature-row h3{color:#282d25}.feature-row p{color:#6e7068!important}
+.site-footer{background:#20251f;border-color:#343b31;color:#f4efe6}.footer-brand{color:#d9a17c}.site-footer .col-6 a{color:#d3c9b9}.footer-bottom{border-color:#41483d;color:#b8b7ab}
+.filter-panel,.info-panel{background:#fffaf2;border:1px solid #d8cdbd;border-radius:4px}.catalog-count{color:#686b61}.form-control,.form-select{background:#fffdf8;border-color:#cfc3b2;color:#20251f}.form-control:focus,.form-select:focus{background:#fffdf8;border-color:#bd7048;box-shadow:0 0 0 .2rem #bd704833;color:#20251f}.form-control::placeholder{color:#99958c}.form-label{color:#393d34}.form-text{color:#77776d}.form-check-input:checked{background-color:#69745a;border-color:#69745a}.input-group-text{background:#e9dfcf;border-color:#cfc3b2;color:#7e4c32}
+.product-visual{border-color:#d8cdbd;border-radius:4px}.product-visual__caption{background:#e9dfcf;color:#595b51}.table{--bs-table-color:#34382f;--bs-table-border-color:#d8cdbd}.modal{--bs-modal-bg:#fffaf2;--bs-modal-color:#20251f;--bs-modal-border-color:#d8cdbd}.alert-info{--bs-alert-color:#394337;--bs-alert-bg:#e4eadc;--bs-alert-border-color:#c6d1b9}.alert-secondary{--bs-alert-color:#4e4c45;--bs-alert-bg:#eee7dc;--bs-alert-border-color:#d8cdbd}
+.island-panel{background-image:radial-gradient(#bd70482b 1px,transparent 1px)}.island-route span{border-color:#bd7048;color:#985333;background:#fffaf2}.island-route p{color:#6e7068}
+.welcome{background:linear-gradient(90deg,#20251feF,#20251f88),url('../images/hero.svg') center/cover}.welcome__content::before{content:"NOIR COFFEE";border-color:#d39a72;color:#f0c6a5;font-family:Georgia,serif;font-weight:500;letter-spacing:.16em}.welcome__subtitle{color:#f4efe6}.welcome__footnote{color:#d7cdbf}
+.breadcrumb{--bs-breadcrumb-divider-color:#9c8c78;--bs-breadcrumb-item-active-color:#6d6a60}.breadcrumb a{color:#8f4e31}
+@media(max-width:991.98px){.hero{background-position:62% center}.hero::before{background:linear-gradient(90deg,rgba(24,28,23,.95),rgba(24,28,23,.72) 70%,rgba(24,28,23,.25)),linear-gradient(0deg,rgba(24,28,23,.55),transparent)}}
+@media(max-width:575.98px){.hero__inner{padding-top:4.5rem}.hero__title{font-size:clamp(3rem,13vw,4.2rem)}.section-space{padding:3.5rem 0}.park-card__picture{height:220px}}
